@@ -1,151 +1,209 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Ahmed%20Mahmoud&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Business%20Analytics%20%7C%20BI%20%7C%20Machine%20Learning&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/hero.svg" width="100%" alt="Ahmed Mahmoud Ahmed: Data Analyst, BI Analyst and Business Analytics Specialist"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=I+don't+just+build+charts.+I+answer+questions.;Raw+data+in%2C+business+decisions+out.;If+a+model+looks+too+good%2C+I+check+why." alt="Typing animation"/>
+**I transform complex data into actionable insights, intelligent predictions, and better business decisions.**
 
-<br><br>
-
-<a href="mailto:ahmed.mo9998@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/ahmed_bebo1000"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=bebo99-BA&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ahmed"/></a>
+<a href="https://github.com/bebo99-BA?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_projects-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+<a href="https://www.instagram.com/ahmed_bebo1000"><img src="https://img.shields.io/badge/Instagram-ahmed__bebo1000-1E293B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
 ---
 
-## 🧠 `SELECT * FROM ahmed;`
+## `SELECT * FROM ahmed;`
 
 ```sql
-SELECT role, studying, based_in, superpower
-FROM   people
-WHERE  name = 'Ahmed Mahmoud';
+SELECT 'Data Analytics & BI'              AS focus_1,
+       'Predictive Analytics & ML'        AS focus_2,
+       'Data Engineering & Automation'    AS focus_3
+FROM   ahmed
+WHERE  problem = 'real business question';
 ```
 
-| role | studying | based_in | superpower |
-|---|---|---|---|
-| Data Analyst | Business Analytics, Egyptian Russian University | Cairo 🇪🇬 | Turning messy data into clear decisions |
+I study **Business Technology (Business Analytics)** at The Egyptian Russian University and have worked as a **Data Analyst at Bravo Electrical Appliances Factory**, building dashboards and ETL workflows with SQL and Python. I completed **AI and Machine Learning training at ITI**, and I like problems where a model has to turn into a decision someone can act on.
+
+**Open to:** Data Analyst · BI Analyst · Reporting Analyst · Power BI Developer · Business Analytics
 
 ---
 
-## 🏆 Highlights
+## Highlights
 
-| 🥇 **1st Place** | 🏭 **Industry Experience** | 🎓 **Graduating** |
-|:---:|:---:|:---:|
-| Data Analysis Datathon, team lead | Data Analyst at Bravo Electrical Appliances | 2027 |
+<table>
+<tr>
+<td align="center" width="25%"><h3>🥇 1st Place</h3>Data Analysis Datathon<br><sub>Team lead</sub></td>
+<td align="center" width="25%"><h3>💼 Industry</h3>Data Analyst<br><sub>Bravo Electrical Appliances</sub></td>
+<td align="center" width="25%"><h3>📊 5+</h3>Interactive Power BI<br>dashboards<br><sub>Built at Bravo</sub></td>
+<td align="center" width="25%"><h3>🧠 90 hours</h3>AI & Machine Learning<br><sub>ITI training</sub></td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Projects That Answer Real Questions
+## Featured Projects
 
-### 🛡️ Can we catch a cyber attack from traffic patterns alone?
-**[Network Intrusion Detection (CICIDS2017)](https://github.com/bebo99-BA/cicids2017-intrusion-detection)** · Team project
+### 01 · Can network traffic alone reveal a cyber attack?
+**Network Intrusion Detection on CICIDS2017** · Team project
 
-`XGBoost` `Genetic Algorithm` `Particle Swarm Optimization` `SMOTE`
+Classifies each network flow as normal or one of 14 attack types, with a leakage-free pipeline and a test set used only once.
 
-> **0.93 macro-F1** across 15 traffic classes, with a leakage-free pipeline and a test set used once.
+| Result | Detail |
+|---|---|
+| **0.927 macro-F1** | 95% CI 0.907 to 0.945, tuned XGBoost |
+| **Hardest case** | Web attack types that look alike in traffic data |
 
-### 🔎 Which reviews deserve a second look?
-**[Amazon Reviews Data Mining](https://github.com/bebo99-BA/amazon-reviews-data-mining)**
-
-`MinHash + LSH` `Random Forest` `TF-IDF` `Isomap`
-
-> **81% accuracy** on 21,000 reviews, and a catch: one column (`VERIFIED_PURCHASE`) was doing most of the work.
-
-### 🏨 Who is likely to cancel a hotel booking?
-**Hotel Booking Demand** · 119,000+ reservations
-
-`Logistic Regression` `Decision Tree` `Random Forest`
-
-> Predicting cancellations to reduce revenue loss and improve demand planning.
+`Python` `XGBoost` `LightGBM` `SMOTE` `Genetic Algorithm` `Particle Swarm Optimization`
 
 <details>
-<summary><b>📂 More projects</b></summary>
+<summary>See per-class performance across models</summary>
+<br>
+<img src="assets/intrusion-f1-by-class.png" width="100%" alt="Heatmap of F1 score per traffic class for each model, from cross-validation"/>
+</details>
+
+**[→ View repository](https://github.com/bebo99-BA/cicids2017-intrusion-detection)**
+
+---
+
+### 02 · Which product reviews deserve a second look?
+**Amazon Reviews Data Mining**
+
+Finds near-duplicate reviews and classifies 21,000 reviews, then checks what the model is really relying on.
+
+| Result | Detail |
+|---|---|
+| **81.4% accuracy** | Random Forest, 4,200 test reviews |
+| **89.6% recall** | Similar-review pairs found by LSH compared with brute force |
+| **The catch** | `VERIFIED_PURCHASE` drives most of the accuracy |
+
+`Python` `MinHash + LSH` `TF-IDF` `Random Forest` `Gradient Boosting` `Isomap`
+
+<details>
+<summary>See what drives the predictions</summary>
+<br>
+<img src="assets/reviews-feature-importance.png" width="80%" alt="Random Forest feature importance, where verified purchase dominates"/>
+</details>
+
+**[→ View repository](https://github.com/bebo99-BA/amazon-reviews-data-mining)**
+
+---
+
+### 03 · Can a university timetable build itself without clashes?
+**AI Timetable Scheduler**
+
+Models scheduling as a constraint satisfaction problem and solves it with backtracking search.
+
+| Result | Detail |
+|---|---|
+| **160 / 160 sessions** | Scheduled with no room, instructor or break violations |
+| **66 instructors** | Each keeps at least one day off |
+
+`Python` `pandas` `Constraint Satisfaction` `Backtracking Search`
+
+<img src="assets/timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
+
+**[→ View repository](https://github.com/bebo99-BA/AI_timetable)** · **[Live app](https://eru-timetable-app.vercel.app)**
+
+---
+
+<details>
+<summary><b>More projects</b></summary>
 <br>
 
-| Project | Question | Tools |
-|---|---|---|
-| 📊 BI Analytics Dashboard | How is the business performing, and where can it grow? | Python, Pandas, Power BI |
-| 🚗 Car Sales Regression | What drives a car's price? Mileage, brand and year stood out. | Scikit-learn, Regression |
-| 📅 AI Timetable Optimizer | Can schedules be built with zero conflicts? | Python, Constraint Satisfaction |
-| 🧭 Least Cost Optimization | What is the cheapest way there? | AI Search, Heuristics |
-| 🤖 Predictive ML Pipeline | From raw data to a tuned, evaluated model | Python, Scikit-learn |
+**Hotel Booking Demand: cancellation prediction**<br>
+Who is likely to cancel? Exploratory analysis, feature engineering and three classifiers (Logistic Regression, Decision Tree, Random Forest) on 119,000+ reservations.<br>
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
+
+**Business Intelligence Analytics Dashboard**<br>
+How are sales, operations and finance performing? A KPI workflow over 10,000+ business records.<br>
+`Power BI` `DAX` `Power Query` `Python`
+
+**Car Sales Regression Analysis**<br>
+What drives a car's price? Linear and multiple regression with feature selection and correlation analysis.<br>
+`Python` `Scikit-learn` `Seaborn`
+
+**End-to-End Machine Learning Pipeline**<br>
+Preprocessing, feature engineering, model selection, tuning and evaluation in one reproducible workflow.<br>
+`Python` `Scikit-learn` `Pandas`
 
 </details>
 
 ---
 
-## 💼 Experience
+## Skills Architecture
 
-**Data Analyst · Bravo Electrical Appliances Factory** · *Jul 2025 – Oct 2025*
+**Programming & Data**<br>
+<img src="https://skillicons.dev/icons?i=py,r,cpp" alt="Python, R and C++"/>
+<img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge" alt="SQL"/>
 
-- Analyzed sales, production and inventory data end to end with **Python and SQL**
-- Built interactive **Power BI dashboards** and KPI reports
-- Cleaned and transformed raw data with **Pandas and NumPy**
-- Translated business requirements into analytical solutions and improvement opportunities
+**Data Analysis**<br>
+`Pandas` `NumPy` `Matplotlib` `Seaborn` `Exploratory Data Analysis` `Statistical Analysis`
+
+**Business Intelligence**<br>
+`Power BI` `DAX` `Power Query` `Tableau` `Looker` `Excel`
+
+**Machine Learning**<br>
+`Scikit-learn` `Logistic Regression` `Linear & Multiple Regression` `Decision Trees` `Random Forest` `Feature Engineering` `Hyperparameter Tuning` `Model Evaluation`
+
+**Data Engineering & Automation**<br>
+`ETL` `Data Cleaning` `Data Transformation` `Data Warehousing` `Data Modeling` `n8n`
 
 ---
 
-## ⚡ How I Work
+## How I Approach a Data Problem
 
 ```mermaid
-flowchart LR
-    A[❓ Business question] --> B[🧹 Clean]
-    B --> C[🔍 Explore]
-    C --> D[🤖 Model]
-    D --> E{Can I trust it?}
-    E -- No --> B
-    E -- Yes --> F[💡 Insight]
-    F --> G[🚀 Decision]
+flowchart TD
+    A([Business Understanding]) --> B([Data Collection])
+    B --> C([Cleaning & Preparation])
+    C --> D([Exploratory Data Analysis])
+    D --> E([Statistical Analysis])
+    E --> F([Predictive Modeling])
+    F --> G([BI & Visualization])
+    G --> H([Actionable Recommendations])
+    classDef step fill:#1E293B,stroke:#3B82F6,color:#F8FAFC
+    classDef goal fill:#0B1120,stroke:#06B6D4,color:#F8FAFC,stroke-width:3px
+    class A,B,C,D,E,F,G step
+    class H goal
 ```
 
-| What happened? | Why? | What's next? | What should we do? |
-|:---:|:---:|:---:|:---:|
-| Descriptive | Diagnostic | Predictive | Prescriptive |
+---
+
+## Journey
+
+| When | Milestone |
+|---|---|
+| **Oct 2023 – Jun 2027** (expected) | B.Sc. Business Technology, Business Analytics Major · The Egyptian Russian University |
+| **Jul 2025 – Oct 2025** | Data Analyst · Bravo Electrical Appliances Factory: 50,000+ records analyzed with Python and SQL, Power BI reporting, ETL pipelines |
+| **Aug 2026** | AI and Machine Learning Trainee · Information Technology Institute (ITI), 90 hours |
+
+**Certifications**<br>
+DataCamp: Data Analysis in Excel · Data Visualization in Excel · Cleaning Data in Python · Data Analysis in Power BI · Introduction to Predictive Analytics in Python<br>
+Academy of Scientific Research & Technology: Soft Skills
+
+**Languages:** English (C1) · French (B1) · Russian (B1)
 
 ---
 
-## 🛠️ Toolbox
-
-**Code & data**<br>
-<img src="https://skillicons.dev/icons?i=python,r,mysql,sklearn,git,github"/>
-
-**BI & automation**<br>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white"/>
-
----
-
-## 📜 Certifications & Courses
-
-`Data Analysis in Excel` `Data Visualization in Excel` `Cleaning Data in Python` `Data Analysis in Power BI` `Introduction to Predictive Analytics in Python` `Database Systems` `SQL` `Artificial Intelligence`
-
----
-
-## 📊 GitHub Analytics
-
+<details>
+<summary><b>GitHub analytics</b></summary>
+<br>
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=bebo99-BA&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bebo99-BA&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api?username=bebo99-BA&show_icons=true&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=F8FAFC" height="170" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bebo99-BA&layout=compact&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=F8FAFC" height="170" alt="Most used languages"/>
 
-<img src="https://streak-stats.demolab.com?user=bebo99-BA&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=bebo99-BA&hide_border=true&background=0B1120&ring=3B82F6&fire=06B6D4&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=06B6D4&sideLabels=94A3B8&dates=94A3B8" alt="GitHub contribution streak"/>
 
 </div>
+</details>
 
 ---
 
 <div align="center">
 
-### 💭 *"Data doesn't speak for itself. I make it talk."*
+### *"Data doesn't speak for itself. I turn it into decisions."*
 
 **Have a question your data should answer? [Let's talk.](mailto:ahmed.mo9998@gmail.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
