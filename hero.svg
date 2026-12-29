@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t">
+<title id="t">Ahmed Mahmoud Ahmed - Data Analyst, Business Intelligence Analyst, Business Analytics Specialist</title>
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+<pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1E293B" stroke-width="1"/></pattern></defs>
+<rect width="900" height="300" rx="18" fill="#0B1120"/><rect width="900" height="300" rx="18" fill="url(#g)" opacity=".6"/>
+<rect x="768" y="63" width="9" height="13" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="783" y="54" width="9" height="22" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="0.3s" repeatCount="indefinite"/></rect>
+<rect x="798" y="58" width="9" height="18" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="0.6s" repeatCount="indefinite"/></rect>
+<rect x="813" y="45" width="9" height="31" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="0.9s" repeatCount="indefinite"/></rect>
+<rect x="828" y="49" width="9" height="27" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
+<rect x="843" y="36" width="9" height="40" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect>
+<rect x="858" y="27" width="9" height="49" rx="2" fill="url(#a)" opacity=".55"><animate attributeName="opacity" values=".25;.8;.25" dur="4s" begin="1.8s" repeatCount="indefinite"/></rect>
+<text x="450" y="126" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#F8FAFC">Ahmed Mahmoud Ahmed</text>
+<text x="450" y="170" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#94A3B8">Data Analyst  ·  BI Analyst  ·  Business Analytics Specialist</text>
+<rect x="390" y="192" width="120" height="4" rx="2" fill="url(#a)"/>
+<clipPath id="c0"><rect x="133" y="222" height="40" width="638"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.000;0.090;0.235;0.250;1.000" values="0;638;638;0;0"/></rect></clipPath>
+<text x="133" y="250" clip-path="url(#c0)" font-family="Consolas,Menlo,monospace" font-size="24" textLength="634" lengthAdjust="spacingAndGlyphs" fill="#06B6D4">Turning Raw Data Into Business Intelligence.</text>
+<clipPath id="c1"><rect x="76" y="222" height="40" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.000;0.250;0.340;0.485;0.500;1.000" values="0;0;753;753;0;0"/></rect></clipPath>
+<text x="76" y="250" clip-path="url(#c1)" font-family="Consolas,Menlo,monospace" font-size="24" textLength="749" lengthAdjust="spacingAndGlyphs" fill="#06B6D4">Building Predictive Models That Solve Real Problems.</text>
+<clipPath id="c2"><rect x="97" y="222" height="40" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.000;0.500;0.590;0.735;0.750;1.000" values="0;0;710;710;0;0"/></rect></clipPath>
+<text x="97" y="250" clip-path="url(#c2)" font-family="Consolas,Menlo,monospace" font-size="24" textLength="706" lengthAdjust="spacingAndGlyphs" fill="#06B6D4">From Business Questions to Data-Driven Decisions.</text>
+<clipPath id="c3"><rect x="140" y="222" height="40" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0.000;0.750;0.840;0.985;1.000" values="0;0;623;623;0"/></rect></clipPath>
+<text x="140" y="250" clip-path="url(#c3)" font-family="Consolas,Menlo,monospace" font-size="24" textLength="619" lengthAdjust="spacingAndGlyphs" fill="#06B6D4">Transforming Data Into Actionable Insights.</text>
+</svg>
