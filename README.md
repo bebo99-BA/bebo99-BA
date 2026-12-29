@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Ahmed Mahmoud Ahmed: Data Analyst, BI Analyst and Business Analytics Specialist"/>
+<img src="hero.svg" width="100%" alt="Ahmed Mahmoud Ahmed: Data Analyst, BI Analyst and Business Analytics Specialist"/>
 
 **I transform complex data into actionable insights, intelligent predictions, and better business decisions.**
 
@@ -58,7 +58,7 @@ Classifies each network flow as normal or one of 14 attack types, with a leakage
 <details>
 <summary>See per-class performance across models</summary>
 <br>
-<img src="assets/intrusion-f1-by-class.png" width="100%" alt="Heatmap of F1 score per traffic class for each model, from cross-validation"/>
+<img src="intrusion-f1-by-class.png" width="100%" alt="Heatmap of F1 score per traffic class for each model, from cross-validation"/>
 </details>
 
 **[→ View repository](https://github.com/bebo99-BA/cicids2017-intrusion-detection)**
@@ -81,7 +81,7 @@ Finds near-duplicate reviews and classifies 21,000 reviews, then checks what the
 <details>
 <summary>See what drives the predictions</summary>
 <br>
-<img src="assets/reviews-feature-importance.png" width="80%" alt="Random Forest feature importance, where verified purchase dominates"/>
+<img src="reviews-feature-importance.png" width="80%" alt="Random Forest feature importance, where verified purchase dominates"/>
 </details>
 
 **[→ View repository](https://github.com/bebo99-BA/amazon-reviews-data-mining)**
@@ -100,7 +100,7 @@ Models scheduling as a constraint satisfaction problem and solves it with backtr
 
 `Python` `pandas` `Constraint Satisfaction` `Backtracking Search`
 
-<img src="assets/timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
+<img src="timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
 
 **[→ View repository](https://github.com/bebo99-BA/AI_timetable)** · **[Live app](https://eru-timetable-app.vercel.app)**
 
