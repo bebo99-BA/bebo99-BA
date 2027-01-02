@@ -1,209 +1,163 @@
 <div align="center">
 
-<img src="hero.svg" width="100%" alt="Ahmed Mahmoud Ahmed: Data Analyst, BI Analyst and Business Analytics Specialist"/>
+<img src="assets/animations/hero-animation.svg" width="100%" alt="Ahmed Mahmoud: Data Scientist | Machine Learning and Predictive Analytics"/>
 
-**I transform complex data into actionable insights, intelligent predictions, and better business decisions.**
+<br/><br/>
 
-<a href="mailto:ahmed.mo9998@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ahmed"/></a>
-<a href="https://github.com/bebo99-BA?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_projects-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
-<a href="https://www.instagram.com/ahmed_bebo1000"><img src="https://img.shields.io/badge/Instagram-ahmed__bebo1000-1E293B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/btn-email.svg" height="40" alt="Email"/></a>
+<a href="https://github.com/bebo99-BA?tab=repositories"><img src="assets/visuals/btn-projects.svg" height="40" alt="All projects"/></a>
+<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/btn-instagram.svg" height="40" alt="Instagram"/></a>
 
 </div>
 
----
+<img src="assets/headings/about.svg" width="100%" alt="About me"/>
 
-## `SELECT * FROM ahmed;`
+<img src="assets/branding/ahmed-logo-animated.gif" align="right" width="190" alt="Animated Data Analytics logo of Ahmed Mahmoud"/>
 
-```sql
-SELECT 'Data Analytics & BI'              AS focus_1,
-       'Predictive Analytics & ML'        AS focus_2,
-       'Data Engineering & Automation'    AS focus_3
-FROM   ahmed
-WHERE  problem = 'real business question';
-```
+**I transform complex data into intelligent predictions, actionable insights, and data-driven business decisions.**
 
-I study **Business Technology (Business Analytics)** at The Egyptian Russian University and have worked as a **Data Analyst at Bravo Electrical Appliances Factory**, building dashboards and ETL workflows with SQL and Python. I completed **AI and Machine Learning training at ITI**, and I like problems where a model has to turn into a decision someone can act on.
+I'm a Data Scientist studying **Business Technology (Business Analytics)** at The Egyptian Russian University. At **Bravo Electrical Appliances Factory** I turned operational and sales data into dashboards and reporting that management used. My machine learning projects cover intrusion detection, anomaly detection, NLP and computer vision.
 
-**Open to:** Data Analyst · BI Analyst · Reporting Analyst · Power BI Developer · Business Analytics
+- 🟢 **Start from the decision.** What should change once we know the answer?
+- 🟢 **Evaluate honestly.** Leakage-free pipelines, baselines and stated limitations.
+- 🟢 **Explain clearly.** A model is useful when people can act on it.
 
----
+<br clear="all"/>
 
-## Highlights
+<img src="assets/headings/highlights.svg" width="100%" alt="Highlights"/>
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>🥇 1st Place</h3>Data Analysis Datathon<br><sub>Team lead</sub></td>
-<td align="center" width="25%"><h3>💼 Industry</h3>Data Analyst<br><sub>Bravo Electrical Appliances</sub></td>
-<td align="center" width="25%"><h3>📊 5+</h3>Interactive Power BI<br>dashboards<br><sub>Built at Bravo</sub></td>
-<td align="center" width="25%"><h3>🧠 90 hours</h3>AI & Machine Learning<br><sub>ITI training</sub></td>
-</tr>
-</table>
+<img src="assets/animations/circuit-background.svg" width="100%" alt="1st place in a Data Analysis Datathon; 50,000+ records analyzed; 5+ Power BI dashboards; about 40% less manual reporting (estimated); 90 hours of AI and ML training at ITI; 5 featured projects"/>
 
----
+<img src="assets/headings/expertise.svg" width="100%" alt="Technical expertise"/>
 
-## Featured Projects
+<img src="assets/visuals/skills.svg" width="100%" alt="Programming and data: Python, SQL, R, Pandas, NumPy, SciPy. Machine learning: Scikit-learn, XGBoost, LightGBM, TensorFlow, Keras. Predictive analytics: forecasting, time series, feature engineering, model tuning. Data science: anomaly detection, NLP, data mining, statistical analysis. Business intelligence: Power BI, DAX, Power Query, Tableau, Excel. Data engineering: ETL, data warehousing, n8n."/>
 
-### 01 · Can network traffic alone reveal a cyber attack?
-**Network Intrusion Detection on CICIDS2017** · Team project
+<img src="assets/headings/projects.svg" width="100%" alt="Featured projects"/>
 
-Classifies each network flow as normal or one of 14 attack types, with a leakage-free pipeline and a test set used only once.
+<a href="https://github.com/bebo99-BA/cicids2017-intrusion-detection"><img src="assets/visuals/p1.svg" width="100%" alt="Network Intrusion Detection on CICIDS2017"/></a>
 
-| Result | Detail |
-|---|---|
-| **0.927 macro-F1** | 95% CI 0.907 to 0.945, tuned XGBoost |
-| **Hardest case** | Web attack types that look alike in traffic data |
-
-`Python` `XGBoost` `LightGBM` `SMOTE` `Genetic Algorithm` `Particle Swarm Optimization`
+**Problem:** spot 14 kinds of attack among normal network traffic, under 606:1 class imbalance.<br>
+**Approach:** leakage-free pipeline on 61,000+ flows and 15 classes, SMOTE on training data only, XGBoost tuned with Particle Swarm Optimization. A Genetic Algorithm written from scratch cut features from 60 to 26; the final model keeps all 60 because the gain did not hold on validation data.<br>
+**Result:** **0.93 test macro-F1** (95% CI 0.907 to 0.945).<br>
+`Python` `XGBoost` `LightGBM` `Scikit-learn` `SMOTE` · **[View repository →](https://github.com/bebo99-BA/cicids2017-intrusion-detection)**
 
 <details>
-<summary>See per-class performance across models</summary>
+<summary>Per-class performance across models</summary>
 <br>
 <img src="intrusion-f1-by-class.png" width="100%" alt="Heatmap of F1 score per traffic class for each model, from cross-validation"/>
 </details>
 
-**[→ View repository](https://github.com/bebo99-BA/cicids2017-intrusion-detection)**
+<br>
 
----
+<a href="https://github.com/bebo99-BA/industrial-digital-twin-predictive-maintenance"><img src="assets/visuals/p2.svg" width="100%" alt="Industrial Digital Twin for Predictive Maintenance"/></a>
 
-### 02 · Which product reviews deserve a second look?
-**Amazon Reviews Data Mining**
+**Problem:** find abnormal machine behaviour when there are no failure labels.<br>
+**Approach:** 4-model unsupervised anomaly ensemble, time-series forecasting, a heuristic health score and a browser-based what-if simulator.<br>
+**Result:** on 112,000+ readings, 3 or more of the 4 models flagged **0.26%**, with median vibration **98 vs 21** for the rest.<br>
+`Python` `Scikit-learn` `Statsmodels` `Plotly` · **[View repository →](https://github.com/bebo99-BA/industrial-digital-twin-predictive-maintenance)**
 
-Finds near-duplicate reviews and classifies 21,000 reviews, then checks what the model is really relying on.
+<br>
 
-| Result | Detail |
-|---|---|
-| **81.4% accuracy** | Random Forest, 4,200 test reviews |
-| **89.6% recall** | Similar-review pairs found by LSH compared with brute force |
-| **The catch** | `VERIFIED_PURCHASE` drives most of the accuracy |
+<a href="https://github.com/bebo99-BA/brighton-tactical-os"><img src="assets/visuals/p3.svg" width="100%" alt="Brighton Tactical OS: team selection analytics"/></a>
 
-`Python` `MinHash + LSH` `TF-IDF` `Random Forest` `Gradient Boosting` `Isomap`
+**Problem:** who should start, in which formation, and with what workload risk?<br>
+**Approach:** injury-window classification, workload forecasting and Hungarian-algorithm lineup optimization in an interactive dashboard. Academic group project using proxy and synthetic player data.<br>
+**Result:** on synthetic test data, **0.81 ROC-AUC**; flagging the riskiest 10% of days caught **54%** of injury windows.<br>
+`Python` `Scikit-learn` `SciPy` `React` · **[View repository →](https://github.com/bebo99-BA/brighton-tactical-os)**
+
+<br>
+
+<a href="https://github.com/bebo99-BA/amazon-reviews-data-mining"><img src="assets/visuals/p4.svg" width="100%" alt="Amazon Review Mining"/></a>
+
+**Problem:** which product reviews deserve a second look?<br>
+**Approach:** MinHash and LSH for near-duplicate reviews, then tree and ensemble classifiers on 21,000 reviews.<br>
+**Result:** **81% accuracy** vs a 50% baseline. Verified-purchase status drives much of that performance.<br>
+`Python` `MinHash / LSH` `TF-IDF` `Random Forest` · **[View repository →](https://github.com/bebo99-BA/amazon-reviews-data-mining)**
 
 <details>
-<summary>See what drives the predictions</summary>
+<summary>What drives the predictions</summary>
 <br>
 <img src="reviews-feature-importance.png" width="80%" alt="Random Forest feature importance, where verified purchase dominates"/>
 </details>
 
-**[→ View repository](https://github.com/bebo99-BA/amazon-reviews-data-mining)**
+<br>
 
----
+<a href="https://github.com/bebo99-BA/Retail-Product-Recognition-System-main"><img src="assets/visuals/p5.svg" width="100%" alt="Retail Product Recognition"/></a>
 
-### 03 · Can a university timetable build itself without clashes?
-**AI Timetable Scheduler**
-
-Models scheduling as a constraint satisfaction problem and solves it with backtracking search.
-
-| Result | Detail |
-|---|---|
-| **160 / 160 sessions** | Scheduled with no room, instructor or break violations |
-| **66 instructors** | Each keeps at least one day off |
-
-`Python` `pandas` `Constraint Satisfaction` `Backtracking Search`
-
-<img src="timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
-
-**[→ View repository](https://github.com/bebo99-BA/AI_timetable)** · **[Live app](https://eru-timetable-app.vercel.app)**
-
----
+**Problem:** recognize fruit and vegetable products in images, including real-world photos.<br>
+**Approach:** MobileNetV2 transfer learning with class weighting and rejection of low-confidence predictions.<br>
+**Scope:** **92 product classes**.<br>
+`Python` `TensorFlow` `Keras` `Scikit-learn` · **[View repository →](https://github.com/bebo99-BA/Retail-Product-Recognition-System-main)**
 
 <details>
 <summary><b>More projects</b></summary>
 <br>
 
-**Hotel Booking Demand: cancellation prediction**<br>
-Who is likely to cancel? Exploratory analysis, feature engineering and three classifiers (Logistic Regression, Decision Tree, Random Forest) on 119,000+ reservations.<br>
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Seaborn`
+**[AI Timetable Scheduler](https://github.com/bebo99-BA/AI_timetable)** · [Live app](https://eru-timetable-app.vercel.app)<br>
+Constraint satisfaction with backtracking search: 160 of 160 sessions scheduled with no room, instructor or break violations.
 
-**Business Intelligence Analytics Dashboard**<br>
-How are sales, operations and finance performing? A KPI workflow over 10,000+ business records.<br>
-`Power BI` `DAX` `Power Query` `Python`
+<img src="timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
 
-**Car Sales Regression Analysis**<br>
-What drives a car's price? Linear and multiple regression with feature selection and correlation analysis.<br>
-`Python` `Scikit-learn` `Seaborn`
-
-**End-to-End Machine Learning Pipeline**<br>
-Preprocessing, feature engineering, model selection, tuning and evaluation in one reproducible workflow.<br>
-`Python` `Scikit-learn` `Pandas`
+**Hotel booking cancellation prediction**: three classifiers on 119,000+ reservations.<br>
+**Business intelligence dashboard**: KPI workflow over 10,000+ records with Power BI, DAX and Python.<br>
+**Car sales regression analysis**: linear and multiple regression with feature selection.<br>
+**End-to-end machine learning pipeline**: preprocessing to evaluation in one reproducible workflow.
 
 </details>
 
----
+<img src="assets/headings/experience.svg" width="100%" alt="Professional experience"/>
 
-## Skills Architecture
+### Data Analyst · Bravo Electrical Appliances Factory
+**Cairo, Egypt · July 2025 – October 2025**
 
-**Programming & Data**<br>
-<img src="https://skillicons.dev/icons?i=py,r,cpp" alt="Python, R and C++"/>
-<img src="https://img.shields.io/badge/SQL-1E293B?style=for-the-badge" alt="SQL"/>
+- Built **5+ interactive Power BI dashboards** and KPI reports for senior management, reducing manual reporting effort by an estimated **40%**.
+- Analyzed **50,000+ operational and sales records** with Python and SQL to surface performance trends.
+- Built and maintained **ETL pipelines** that improved data quality for BI reporting.
+- Applied descriptive and diagnostic analytics to production and inventory data to identify process inefficiencies.
+- Worked with operations and management stakeholders to turn business requirements into analytical solutions.
 
-**Data Analysis**<br>
-`Pandas` `NumPy` `Matplotlib` `Seaborn` `Exploratory Data Analysis` `Statistical Analysis`
+<img src="assets/headings/education.svg" width="100%" alt="Education and training"/>
 
-**Business Intelligence**<br>
-`Power BI` `DAX` `Power Query` `Tableau` `Looker` `Excel`
+### 🎓 BSc Business Technology, Business Analytics Major
+**The Egyptian Russian University, Cairo · October 2023 – June 2027 (expected)**<br>
+Coursework: Predictive Analytics, Artificial Intelligence, Data Warehousing, Database Systems & SQL.
 
-**Machine Learning**<br>
-`Scikit-learn` `Logistic Regression` `Linear & Multiple Regression` `Decision Trees` `Random Forest` `Feature Engineering` `Hyperparameter Tuning` `Model Evaluation`
+### 🧠 AI and Machine Learning Trainee
+**Information Technology Institute (ITI) · August 2026**<br>
+90-hour program in neural networks and deep learning, data preparation, probability and statistics, linear algebra and optimization, including an 18-hour practical project.
 
-**Data Engineering & Automation**<br>
-`ETL` `Data Cleaning` `Data Transformation` `Data Warehousing` `Data Modeling` `n8n`
+<img src="assets/headings/achievements.svg" width="100%" alt="Achievements and certifications"/>
 
----
+**🥇 1st Place, Data Analysis Datathon.** Led a team through data cleaning, exploratory analysis, visualization and presentation of business insights.
 
-## How I Approach a Data Problem
-
-```mermaid
-flowchart TD
-    A([Business Understanding]) --> B([Data Collection])
-    B --> C([Cleaning & Preparation])
-    C --> D([Exploratory Data Analysis])
-    D --> E([Statistical Analysis])
-    E --> F([Predictive Modeling])
-    F --> G([BI & Visualization])
-    G --> H([Actionable Recommendations])
-    classDef step fill:#1E293B,stroke:#3B82F6,color:#F8FAFC
-    classDef goal fill:#0B1120,stroke:#06B6D4,color:#F8FAFC,stroke-width:3px
-    class A,B,C,D,E,F,G step
-    class H goal
-```
-
----
-
-## Journey
-
-| When | Milestone |
-|---|---|
-| **Oct 2023 – Jun 2027** (expected) | B.Sc. Business Technology, Business Analytics Major · The Egyptian Russian University |
-| **Jul 2025 – Oct 2025** | Data Analyst · Bravo Electrical Appliances Factory: 50,000+ records analyzed with Python and SQL, Power BI reporting, ETL pipelines |
-| **Aug 2026** | AI and Machine Learning Trainee · Information Technology Institute (ITI), 90 hours |
-
-**Certifications**<br>
-DataCamp: Data Analysis in Excel · Data Visualization in Excel · Cleaning Data in Python · Data Analysis in Power BI · Introduction to Predictive Analytics in Python<br>
-Academy of Scientific Research & Technology: Soft Skills
-
+**DataCamp:** Predictive Analytics in Python · Cleaning Data in Python · Data Analysis in Power BI · Data Analysis in Excel · Data Visualization in Excel<br>
+**Academy of Scientific Research & Technology:** Soft Skills<br>
 **Languages:** English (C1) · French (B1) · Russian (B1)
 
----
+<img src="assets/headings/analytics.svg" width="100%" alt="GitHub analytics"/>
 
-<details>
-<summary><b>GitHub analytics</b></summary>
-<br>
-<div align="center">
+<img src="assets/visuals/analytics.svg" width="100%" alt="GitHub statistics, most used languages and weekly activity"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=bebo99-BA&show_icons=true&hide_border=true&bg_color=0B1120&title_color=3B82F6&icon_color=06B6D4&text_color=F8FAFC" height="170" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bebo99-BA&layout=compact&hide_border=true&bg_color=0B1120&title_color=3B82F6&text_color=F8FAFC" height="170" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=bebo99-BA&hide_border=true&background=0B1120&ring=3B82F6&fire=06B6D4&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=06B6D4&sideLabels=94A3B8&dates=94A3B8" alt="GitHub contribution streak"/>
-
-</div>
-</details>
-
----
+<img src="assets/headings/connect.svg" width="100%" alt="Connect with me"/>
 
 <div align="center">
 
-### *"Data doesn't speak for itself. I turn it into decisions."*
+<b>Have a question your data should answer? Let's talk.</b><br/><br/>
 
-**Have a question your data should answer? [Let's talk.](mailto:ahmed.mo9998@gmail.com)**
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/btn-email.svg" height="40" alt="Email"/></a>
+<a href="https://github.com/bebo99-BA"><img src="assets/visuals/btn-github.svg" height="40" alt="GitHub"/></a>
+<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/btn-instagram.svg" height="40" alt="Instagram"/></a>
+
+<sub>ahmed.mo9998@gmail.com</sub>
+
+<!-- Add when available:
+<a href="YOUR_LINKEDIN_URL">LinkedIn</a> · <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
+-->
+
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
+
+<img src="assets/branding/ahmed-logo-animation.svg" width="360" alt="Data Analytics, Ahmed Mahmoud"/>
+
+<img src="assets/animations/footer-wave.svg" width="100%" alt="Turning data into decisions."/>
 
 </div>
