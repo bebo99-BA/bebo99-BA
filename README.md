@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/sig-link-email.svg" height="40" alt="Email"/></a><img src="assets/visuals/sig-bus-sm.svg" height="40" alt=""/><a href="https://github.com/bebo99-BA?tab=repositories"><img src="assets/visuals/sig-link-projects.svg" height="40" alt="All projects"/></a><img src="assets/visuals/sig-bus-sm.svg" height="40" alt=""/><a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/sig-link-instagram.svg" height="40" alt="Instagram"/></a><img src="assets/visuals/sig-bus-sm.svg" height="40" alt=""/><a href="https://www.linkedin.com/in/ahmed-mahmoud-099a77349"><img src="assets/visuals/sig-link-linkedin.svg" height="40" alt="LinkedIn"/></a><img src="assets/visuals/sig-bus-sm.svg" height="40" alt=""/><a href="https://www.kaggle.com"><img src="assets/visuals/sig-link-kaggle.svg" height="40" alt="Kaggle"/></a>
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/sig-link-email.svg" height="46" alt="Email"/></a><img src="assets/visuals/sig-bus-sm.svg" height="46" alt=""/><a href="https://github.com/bebo99-BA?tab=repositories"><img src="assets/visuals/sig-link-projects.svg" height="46" alt="All projects"/></a><img src="assets/visuals/sig-bus-sm.svg" height="46" alt=""/><a href="https://www.linkedin.com/in/ahmed-mahmoud-099a77349"><img src="assets/visuals/sig-link-linkedin.svg" height="46" alt="LinkedIn"/></a><img src="assets/visuals/sig-bus-sm.svg" height="46" alt=""/><a href="https://www.kaggle.com"><img src="assets/visuals/sig-link-kaggle.svg" height="46" alt="Kaggle"/></a>
 
 <br/><br/>
 
@@ -165,8 +165,6 @@ Coursework: Predictive Analytics, Artificial Intelligence, Data Warehousing, Dat
 <a href="https://www.linkedin.com/in/ahmed-mahmoud-099a77349"><img src="assets/visuals/link-linkedin.svg" height="44" alt="LinkedIn"/></a>
 &nbsp;&nbsp;
 <a href="https://www.kaggle.com"><img src="assets/visuals/link-kaggle.svg" height="44" alt="Kaggle"/></a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/link-instagram.svg" height="44" alt="Instagram"/></a>
 
 <br/><br/>
 
