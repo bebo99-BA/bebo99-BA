@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Capability architecture: Data Analysis, Machine Learning, Business Intelligence, Programming, Automation">
+<title>Capability Architecture — Technical Skills</title>
+<defs>
+  <pattern id="sgrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#246B4B" stroke-opacity=".13"/></pattern>
+</defs>
+<style>
+  .cl-in{animation:clIn .8s cubic-bezier(.22,1,.36,1) both}@keyframes clIn{from{opacity:.25;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .cl-bar{animation:clBar 5.6s ease-in-out infinite}@keyframes clBar{0%,100%{opacity:.38}25%{opacity:1}55%{opacity:.38}}
+  .cp{stroke-dasharray:10 30;animation:cp 3.2s linear infinite}@keyframes cp{to{stroke-dashoffset:-40}}
+  .tw{animation:tw 3.6s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="268" fill="#101714"/>
+<rect width="1200" height="268" fill="url(#sgrid)"/>
+<rect x=".5" y=".5" width="1199" height="267" fill="none" stroke="#246B4B" stroke-opacity=".55"/>
+
+<path d="M388 78 H418" stroke="#246B4B" stroke-width="1.4"/>
+<path class="cp" style="animation-delay:0s" d="M388 78 H418" stroke="#48D597" stroke-width="2.2"/>
+<path d="M782 78 H812" stroke="#246B4B" stroke-width="1.4"/>
+<path class="cp" style="animation-delay:-1.0s" d="M782 78 H812" stroke="#48D597" stroke-width="2.2"/>
+<path d="M388 194 H418" stroke="#246B4B" stroke-width="1.4"/>
+<path class="cp" style="animation-delay:-2.0s" d="M388 194 H418" stroke="#48D597" stroke-width="2.2"/>
+<path d="M782 194 H812" stroke="#246B4B" stroke-width="1.4"/>
+<path class="cp" style="animation-delay:-3.0s" d="M782 194 H812" stroke="#48D597" stroke-width="2.2"/>
+<circle class="tw" cx="403" cy="78" r="2.8" fill="#48D597"/>
+<circle class="tw" style="animation-delay:-1s" cx="797" cy="78" r="2.8" fill="#48D597"/>
+<circle class="tw" style="animation-delay:-2s" cx="403" cy="194" r="2.8" fill="#48D597"/>
+<circle class="tw" style="animation-delay:-3s" cx="797" cy="194" r="2.8" fill="#48D597"/>
+
+
+    <g class="cl-in" style="animation-delay:0.00s">
+      <rect x="28" y="28" width="360" height="100" fill="#141E19" fill-opacity=".85" stroke="#246B4B" stroke-width="1"/>
+      <rect class="cl-bar" style="animation-delay:-0.0s" x="28" y="28" width="3.5" height="100" fill="#48D597"/>
+      <text x="48" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">C·01  //  DATA ANALYSIS</text>
+      <line x1="48" y1="64" x2="368" y2="64" stroke="#246B4B" stroke-opacity=".5" stroke-width="1"/>
+      <text x="48" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Pandas  ·  NumPy  ·  SciPy</text><text x="48" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Statistical Analysis  ·  Data Mining</text>
+    </g>
+    <g class="cl-in" style="animation-delay:0.14s">
+      <rect x="418" y="28" width="364" height="212" fill="#141E19" fill-opacity=".85" stroke="#246B4B" stroke-width="1"/>
+      <rect class="cl-bar" style="animation-delay:-0.8s" x="418" y="28" width="3.5" height="212" fill="#48D597"/>
+      <text x="438" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">C·02  //  MACHINE LEARNING &amp; AI</text>
+      <line x1="438" y1="64" x2="762" y2="64" stroke="#246B4B" stroke-opacity=".5" stroke-width="1"/>
+      <text x="438" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Scikit-learn  ·  XGBoost  ·  LightGBM</text><text x="438" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">TensorFlow  ·  Keras  ·  NLP</text><text x="438" y="144" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Anomaly Detection  ·  Forecasting</text><text x="438" y="170" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Time Series  ·  Feature Engineering</text><text x="438" y="196" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Model Tuning</text>
+    </g>
+    <g class="cl-in" style="animation-delay:0.29s">
+      <rect x="812" y="28" width="360" height="100" fill="#141E19" fill-opacity=".85" stroke="#246B4B" stroke-width="1"/>
+      <rect class="cl-bar" style="animation-delay:-1.6s" x="812" y="28" width="3.5" height="100" fill="#48D597"/>
+      <text x="832" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">C·03  //  BUSINESS INTELLIGENCE</text>
+      <line x1="832" y1="64" x2="1152" y2="64" stroke="#246B4B" stroke-opacity=".5" stroke-width="1"/>
+      <text x="832" y="92" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Power BI  ·  DAX  ·  Power Query</text><text x="832" y="118" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Tableau  ·  Excel</text>
+    </g>
+    <g class="cl-in" style="animation-delay:0.40s">
+      <rect x="28" y="148" width="360" height="92" fill="#141E19" fill-opacity=".85" stroke="#246B4B" stroke-width="1"/>
+      <rect class="cl-bar" style="animation-delay:-2.2s" x="28" y="148" width="3.5" height="92" fill="#48D597"/>
+      <text x="48" y="174" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">C·04  //  PROGRAMMING</text>
+      <line x1="48" y1="184" x2="368" y2="184" stroke="#246B4B" stroke-opacity=".5" stroke-width="1"/>
+      <text x="48" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">Python  ·  SQL  ·  R</text>
+    </g>
+    <g class="cl-in" style="animation-delay:0.50s">
+      <rect x="812" y="148" width="360" height="92" fill="#141E19" fill-opacity=".85" stroke="#246B4B" stroke-width="1"/>
+      <rect class="cl-bar" style="animation-delay:-2.8s" x="812" y="148" width="3.5" height="92" fill="#48D597"/>
+      <text x="832" y="174" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">C·05  //  AUTOMATION &amp; DATA</text>
+      <line x1="832" y1="184" x2="1152" y2="184" stroke="#246B4B" stroke-opacity=".5" stroke-width="1"/>
+      <text x="832" y="212" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500" fill="#E8F0EA">ETL  ·  Data Warehousing  ·  n8n</text>
+    </g>
+</svg>

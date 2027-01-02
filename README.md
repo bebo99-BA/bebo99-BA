@@ -1,18 +1,26 @@
 <div align="center">
 
-<img src="assets/animations/hero-animation.svg" width="100%" alt="Ahmed Mahmoud: Data Scientist | Machine Learning and Predictive Analytics"/>
+<img src="assets/animations/signature-hero.svg" width="100%" alt="Ahmed Mahmoud: Data Scientist | Machine Learning and Predictive Analytics"/>
 
 <br/><br/>
 
-<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/btn-email.svg" height="40" alt="Email"/></a>
-<a href="https://github.com/bebo99-BA?tab=repositories"><img src="assets/visuals/btn-projects.svg" height="40" alt="All projects"/></a>
-<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/btn-instagram.svg" height="40" alt="Instagram"/></a>
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/sig-link-email.svg" height="56" alt="Email"/></a><img src="assets/visuals/sig-bus.svg" height="56" alt=""/><a href="https://github.com/bebo99-BA?tab=repositories"><img src="assets/visuals/sig-link-projects.svg" height="56" alt="All projects"/></a><img src="assets/visuals/sig-bus.svg" height="56" alt=""/><a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/sig-link-instagram.svg" height="56" alt="Instagram"/></a>
+
+<br/><br/>
+
+<img src="assets/visuals/signature-skills.svg" width="100%" alt="Programming and data: Python, SQL, R, Pandas, NumPy, SciPy. Machine learning: Scikit-learn, XGBoost, LightGBM, TensorFlow, Keras. Predictive analytics: forecasting, time series, feature engineering, model tuning. Data science: anomaly detection, NLP, data mining, statistical analysis. Business intelligence: Power BI, DAX, Power Query, Tableau, Excel. Data engineering: ETL, data warehousing, n8n."/>
+
+<br/><br/>
+
+<img src="assets/animations/signature-kpis.svg" width="100%" alt="1st place in a Data Analysis Datathon; 50,000+ records analyzed; 5+ Power BI dashboards; about 40% less manual reporting (estimated); 90 hours of AI and ML training at ITI; 5 featured projects"/>
 
 </div>
 
+<br/>
+
 <img src="assets/headings/about.svg" width="100%" alt="About me"/>
 
-<img src="assets/branding/ahmed-logo-animated.gif" align="right" width="190" alt="Animated Data Analytics logo of Ahmed Mahmoud"/>
+<img src="assets/branding/ahmed-logo-animated.gif" align="right" width="170" alt="Animated Data Analytics logo of Ahmed Mahmoud"/>
 
 **I transform complex data into intelligent predictions, actionable insights, and data-driven business decisions.**
 
@@ -24,13 +32,7 @@ I'm a Data Scientist studying **Business Technology (Business Analytics)** at Th
 
 <br clear="all"/>
 
-<img src="assets/headings/highlights.svg" width="100%" alt="Highlights"/>
-
-<img src="assets/animations/circuit-background.svg" width="100%" alt="1st place in a Data Analysis Datathon; 50,000+ records analyzed; 5+ Power BI dashboards; about 40% less manual reporting (estimated); 90 hours of AI and ML training at ITI; 5 featured projects"/>
-
-<img src="assets/headings/expertise.svg" width="100%" alt="Technical expertise"/>
-
-<img src="assets/visuals/skills.svg" width="100%" alt="Programming and data: Python, SQL, R, Pandas, NumPy, SciPy. Machine learning: Scikit-learn, XGBoost, LightGBM, TensorFlow, Keras. Predictive analytics: forecasting, time series, feature engineering, model tuning. Data science: anomaly detection, NLP, data mining, statistical analysis. Business intelligence: Power BI, DAX, Power Query, Tableau, Excel. Data engineering: ETL, data warehousing, n8n."/>
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
 
 <img src="assets/headings/projects.svg" width="100%" alt="Featured projects"/>
 
@@ -98,12 +100,16 @@ Constraint satisfaction with backtracking search: 160 of 160 sessions scheduled 
 
 <img src="timetable-sessions.svg" width="70%" alt="Sessions per day: Sunday 43, Monday 25, Tuesday 32, Wednesday 36, Thursday 24"/>
 
+<br/><br/>
+
 **Hotel booking cancellation prediction**: three classifiers on 119,000+ reservations.<br>
 **Business intelligence dashboard**: KPI workflow over 10,000+ records with Power BI, DAX and Python.<br>
 **Car sales regression analysis**: linear and multiple regression with feature selection.<br>
 **End-to-end machine learning pipeline**: preprocessing to evaluation in one reproducible workflow.
 
 </details>
+
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
 
 <img src="assets/headings/experience.svg" width="100%" alt="Professional experience"/>
 
@@ -116,6 +122,8 @@ Constraint satisfaction with backtracking search: 160 of 160 sessions scheduled 
 - Applied descriptive and diagnostic analytics to production and inventory data to identify process inefficiencies.
 - Worked with operations and management stakeholders to turn business requirements into analytical solutions.
 
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
+
 <img src="assets/headings/education.svg" width="100%" alt="Education and training"/>
 
 ### 🎓 BSc Business Technology, Business Analytics Major
@@ -126,6 +134,8 @@ Coursework: Predictive Analytics, Artificial Intelligence, Data Warehousing, Dat
 **Information Technology Institute (ITI) · August 2026**<br>
 90-hour program in neural networks and deep learning, data preparation, probability and statistics, linear algebra and optimization, including an 18-hour practical project.
 
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
+
 <img src="assets/headings/achievements.svg" width="100%" alt="Achievements and certifications"/>
 
 **🥇 1st Place, Data Analysis Datathon.** Led a team through data cleaning, exploratory analysis, visualization and presentation of business insights.
@@ -134,9 +144,13 @@ Coursework: Predictive Analytics, Artificial Intelligence, Data Warehousing, Dat
 **Academy of Scientific Research & Technology:** Soft Skills<br>
 **Languages:** English (C1) · French (B1) · Russian (B1)
 
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
+
 <img src="assets/headings/analytics.svg" width="100%" alt="GitHub analytics"/>
 
 <img src="assets/visuals/analytics.svg" width="100%" alt="GitHub statistics, most used languages and weekly activity"/>
+
+<img src="assets/animations/section-divider.svg" width="100%" alt=""/>
 
 <img src="assets/headings/connect.svg" width="100%" alt="Connect with me"/>
 
@@ -144,9 +158,13 @@ Coursework: Predictive Analytics, Artificial Intelligence, Data Warehousing, Dat
 
 <b>Have a question your data should answer? Let's talk.</b><br/><br/>
 
-<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/btn-email.svg" height="40" alt="Email"/></a>
-<a href="https://github.com/bebo99-BA"><img src="assets/visuals/btn-github.svg" height="40" alt="GitHub"/></a>
-<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/btn-instagram.svg" height="40" alt="Instagram"/></a>
+<a href="mailto:ahmed.mo9998@gmail.com"><img src="assets/visuals/link-email.svg" height="44" alt="Email"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/bebo99-BA"><img src="assets/visuals/link-github.svg" height="44" alt="GitHub"/></a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/ahmed_bebo1000"><img src="assets/visuals/link-instagram.svg" height="44" alt="Instagram"/></a>
+
+<br/><br/>
 
 <sub>ahmed.mo9998@gmail.com</sub>
 

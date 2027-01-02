@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 216" width="1200" height="216" role="img" aria-label="Highlights: 1st Place Data Analysis Datathon, 50,000+ records analyzed, 5+ Power BI dashboards, ~40% less manual reporting (estimated), 90h AI &amp; ML training at ITI, 5 featured projects">
+<title>Highlights — Numerical Signature</title>
+<defs>
+  <pattern id="kgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#246B4B" stroke-opacity=".12"/></pattern>
+</defs>
+<style>
+  .kr{animation:kr .9s cubic-bezier(.22,1,.36,1) both}@keyframes kr{from{opacity:.2;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .kp{stroke-dasharray:80 1120;animation:kp 7s linear infinite}@keyframes kp{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+  .ktw{animation:ktw 4s ease-in-out infinite}@keyframes ktw{0%,100%{opacity:.3}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="216" fill="#101714"/>
+<rect width="1200" height="216" fill="url(#kgrid)"/>
+<!-- Editorial top/bottom hairlines with traveling emerald pulse -->
+<line x1="0" y1="1" x2="1200" y2="1" stroke="#246B4B" stroke-width="1"/>
+<line class="kp" x1="0" y1="1" x2="1200" y2="1" stroke="#48D597" stroke-width="2.2"/>
+<line x1="0" y1="215" x2="1200" y2="215" stroke="#246B4B" stroke-width="1"/>
+<!-- Hairline column dividers (NO identical card boxes!) -->
+<line x1="300" y1="24" x2="300" y2="192" stroke="#246B4B" stroke-opacity=".55" stroke-width="1"/>
+<line x1="600" y1="24" x2="600" y2="192" stroke="#246B4B" stroke-opacity=".55" stroke-width="1"/>
+<line x1="900" y1="24" x2="900" y2="192" stroke="#246B4B" stroke-opacity=".55" stroke-width="1"/>
+<line x1="324" y1="108" x2="876" y2="108" stroke="#246B4B" stroke-opacity=".40" stroke-width="1"/>
+
+<!-- LEFT HERO ANCHOR: 1st PLACE -->
+<g class="kr" style="animation-delay:.05s">
+  <circle class="ktw" cx="46" cy="40" r="3" fill="#48D597"/>
+  <text x="58" y="44" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">HIGHLIGHT  01</text>
+  <text x="44" y="132" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="86" font-weight="900" fill="#48D597">1st</text>
+  <text x="46" y="160" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#E8F0EA">PLACE</text>
+  <text x="46" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#A8B9AD">Data Analysis Datathon</text>
+</g>
+
+<!-- CENTER-LEFT TOP: 50K+ RECORDS -->
+<g class="kr" style="animation-delay:.16s">
+  <text x="328" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#E8F0EA">50K+</text>
+  <text x="476" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#48D597">RECORDS</text>
+  <text x="476" y="73" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#A8B9AD">Analyzed</text>
+</g>
+<!-- CENTER-LEFT BOTTOM: 5+ DASHBOARDS -->
+<g class="kr" style="animation-delay:.24s">
+  <text x="328" y="166" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#E8F0EA">5+</text>
+  <text x="424" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#48D597">DASHBOARDS</text>
+  <text x="424" y="167" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#A8B9AD">Power BI, for mgmt.</text>
+</g>
+
+<!-- CENTER-RIGHT TOP: ~40% LESS -->
+<g class="kr" style="animation-delay:.32s">
+  <text x="628" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#E8F0EA">~40%</text>
+  <text x="774" y="54" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#48D597">LESS EFFORT</text>
+  <text x="774" y="73" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#A8B9AD">Manual reporting (est.)</text>
+</g>
+<!-- CENTER-RIGHT BOTTOM: 90h TRAINING -->
+<g class="kr" style="animation-delay:.40s">
+  <text x="628" y="166" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="800" fill="#E8F0EA">90h</text>
+  <text x="738" y="148" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#48D597">TRAINING</text>
+  <text x="738" y="167" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#A8B9AD">AI &amp; ML at ITI</text>
+</g>
+
+<!-- RIGHT ANCHOR: 5 FEATURED PROJECTS + mini rising telemetry bars -->
+<g class="kr" style="animation-delay:.48s">
+  <text x="930" y="44" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#48D597">PORTFOLIO  06</text>
+  <text x="928" y="132" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="86" font-weight="900" fill="#E8F0EA">5</text>
+  <rect x="1028" y="114" width="12" height="18" rx="2" fill="#246B4B"/>
+  <rect x="1046" y="102" width="12" height="30" rx="2" fill="#246B4B"/>
+  <rect x="1064" y="90"  width="12" height="42" rx="2" fill="#48D597" fill-opacity=".65"/>
+  <rect x="1082" y="76"  width="12" height="56" rx="2" fill="#48D597" fill-opacity=".85"/>
+  <rect x="1100" y="60"  width="12" height="72" rx="2" fill="#48D597"/>
+  <text x="930" y="160" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#E8F0EA">PROJECTS</text>
+  <text x="930" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#A8B9AD">Featured below</text>
+</g>
+</svg>
