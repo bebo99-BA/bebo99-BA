@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 44" width="152" height="44" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs>
+  <linearGradient id="tg" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#48D597" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#48D597" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#48D597" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .sig{animation:sig 3.2s ease-in-out -0.4s infinite}
+  @keyframes sig{0%,100%{opacity:.55}50%{opacity:1}}
+  .glw{animation:glw 4.8s ease-in-out -0.4s infinite}
+  @keyframes glw{0%,100%{opacity:.22}50%{opacity:.85}}
+  @media (prefers-reduced-motion:reduce){.sig,.glw{animation:none!important}}
+</style>
+<polygon points="9,1 151,1 151,35 143,43 1,43 1,9" fill="#101714" fill-opacity=".95" stroke="#246B4B" stroke-width="1.3"/>
+<path d="M1 15 V9 L9 1 H21" fill="none" stroke="#48D597" stroke-width="1.6"/>
+<path d="M151 29 V35 L143 43 H131" fill="none" stroke="#48D597" stroke-width="1.6"/>
+<rect class="glw" x="18" y="40" width="116" height="2" rx="1" fill="url(#tg)"/>
+<g class="sig" transform="translate(16,13) scale(0.75)"><path fill="#48D597" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></g>
+<text x="88.0" y="26.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#E8F0EA" text-anchor="middle">LINKEDIN</text>
+</svg>

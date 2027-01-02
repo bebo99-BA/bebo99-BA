@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" width="140" height="44" role="img" aria-label="Kaggle">
+<title>Kaggle</title>
+<defs>
+  <linearGradient id="tg" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#48D597" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#48D597" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#48D597" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .sig{animation:sig 3.2s ease-in-out -1.4s infinite}
+  @keyframes sig{0%,100%{opacity:.55}50%{opacity:1}}
+  .glw{animation:glw 4.8s ease-in-out -1.4s infinite}
+  @keyframes glw{0%,100%{opacity:.22}50%{opacity:.85}}
+  @media (prefers-reduced-motion:reduce){.sig,.glw{animation:none!important}}
+</style>
+<polygon points="9,1 139,1 139,35 131,43 1,43 1,9" fill="#101714" fill-opacity=".95" stroke="#246B4B" stroke-width="1.3"/>
+<path d="M1 15 V9 L9 1 H21" fill="none" stroke="#48D597" stroke-width="1.6"/>
+<path d="M139 29 V35 L131 43 H119" fill="none" stroke="#48D597" stroke-width="1.6"/>
+<rect class="glw" x="18" y="40" width="104" height="2" rx="1" fill="url(#tg)"/>
+<g class="sig" transform="translate(16,13) scale(0.75)"><path fill="#48D597" d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358"/></g>
+<text x="82.0" y="26.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#E8F0EA" text-anchor="middle">KAGGLE</text>
+</svg>

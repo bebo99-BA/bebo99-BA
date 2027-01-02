@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 56" width="152" height="56" role="img" aria-label="Kaggle">
+<title>Kaggle</title>
+<style>
+  .nd{animation:nd 3.4s ease-in-out -1.5s infinite}@keyframes nd{0%,100%{opacity:.5}50%{opacity:1}}
+  .ln{stroke-dasharray:38 152;animation:ln 5.5s linear -1.5s infinite}@keyframes ln{to{stroke-dashoffset:-190}}
+  @media (prefers-reduced-motion:reduce){.nd,.ln{animation:none!important}}
+</style>
+<line x1="0" y1="50" x2="152" y2="50" stroke="#246B4B" stroke-width="1.2" stroke-opacity=".8"/>
+<line class="ln" x1="0" y1="50" x2="152" y2="50" stroke="#48D597" stroke-width="2.2"/>
+<g class="nd" transform="translate(6,14) scale(0.88)"><path fill="#48D597" d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358"/></g>
+<text x="36" y="18" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#48D597">05  ↗  DATA</text>
+<text x="36" y="36" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.8" fill="#E8F0EA">KAGGLE</text>
+</svg>
